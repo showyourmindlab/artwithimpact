@@ -446,7 +446,7 @@ export default function Home() {
       <footer className="footer">
         <div className="container footer-inner">
           <p>Contacts: atstaff@u.sogang.ac.kr</p>
-          <p>Copyright 2025. Sogang Art With Impact. All rights reserved.</p>
+          <p>Copyright 2026. Sogang Art With Impact. All rights reserved.</p>
           <div className="footer-logos">
             {footerLogos.map((logo) => (
               <Image
