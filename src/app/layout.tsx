@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Art With Impact",
-  description: "Empty Next.js project scaffold"
+  description: "Sogang Art With Impact Initiative"
 };
 
 export default function RootLayout({
