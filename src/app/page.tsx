@@ -14,7 +14,7 @@ const sections = [
   { id: "programs", label: "Programs" },
   { id: "archive", label: "Archive" },
   { id: "impacts", label: "Impacts" },
-  { id: "sponsors", label: "Sponsors" }
+  { id: "sponsors", label: "Partners" }
 ];
 
 const committee = [
@@ -59,23 +59,31 @@ const programs = [
 
 const impacts = [
   {
+    year: "2026",
+    items: [
+      "체혐형 전시 '공론지', ISEA(International Symposium on Electronic Art)에 선정"
+    ]
+  },
+  {
     year: "2025",
     items: [
       "단편영상 '리와인드' 서강청년영화제 상영작 선정",
       "체험형 전시 '고쳐쓰기' 대구희움일본군위안부 역사관 전시 및 ISEA 2026 발표",
-      "체험형 전시 '기록도록' 서강대학교 이주연 갤러리 전시"
+      "체험형 전시 '기록도록' 서강대학교 이주연 갤러리 전시",
+      "예술창업팀 UDN과 INKUDA, 2025 아트코리아랩 대학예술창업 피칭어워즈에서 최종 우수팀으로 선정"
     ]
   },
   {
     year: "2024",
-    items: ["미국 4개 대학과 함께 위안부 문제 인문예술 프로젝트 국제공동발표회 개최"]
+    items: ["미국 UCLA 등 4개 대학과 함께 위안부 문제 인문예술 프로젝트 국제공동발표회 개최"]
   },
   {
     year: "2023",
     items: [
       "UDN팀 다큐멘터리 '소망빛(Wishful Light)' LA Women in Film Festival 공식 선정",
       "가상 AI 캐릭터 디토 프로젝트 ISEA 2025 발표",
-      "수신양호팀 팀장, MIT Media Lab 소셜 임팩트 분야 대학원 진학"
+      "수신양호팀 팀장, MIT Media Lab 소셜 임팩트 분야 대학원 진학",
+      "걷는사이 팀, 2023 아트코리아랩 대학예술창업 최우수상 선정"
     ]
   }
 ];
@@ -280,8 +288,8 @@ export default function Home() {
               사회적 불평등, 지속 가능한 환경, 청년 세대의 행복, 사회적 양극화,
               그리고 AI로 인한 변화 등 우리 사회가 직면한 여러 문제들에
               주목합니다. 2023년부터는 미국 NGO CARE의 기금을 기반으로 전시 여성
-              인권 문제를 다루는 크리에이터를 지원하고 있으며, 2026년부터는 Kakao
-              Impact 재단과 함께 테크포임팩트 수업을 공동 진행합니다.
+              인권 문제를 다루는 크리에이터를 지원하고 있으며, 예술경영지원센터 아트코리아랩의 도움을 받아 예술창업프로그램을 운영하였고, 
+              2026년부터는 Kakao Impact 재단과 함께 테크포임팩트 수업을 공동 진행합니다.
             </motion.p>
           </Reveal>
         </section>
@@ -419,7 +427,7 @@ export default function Home() {
 
         <section id="sponsors" className="section">
           <Reveal>
-            <h2>Sponsors</h2>
+            <h2>Partners</h2>
             <div className="sponsor-grid">
               {sponsors.map((sponsor) => (
                 <motion.div
