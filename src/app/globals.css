@@ -334,7 +334,7 @@ a {
 /* Committee: smaller profile photos on narrow screens */
 .committee-section .portrait {
   width: 75%;
-  max-width: 300px;
+  max-width: 310px;
   min-height: 0;
   margin-inline: auto;
 }
