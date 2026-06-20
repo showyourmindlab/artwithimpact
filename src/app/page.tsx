@@ -124,9 +124,9 @@ const videoPlaylists = [
     title: "예술창업",
     subtitle: "Art × Tech Start-up",
     embedSrc:
-      "https://www.youtube.com/embed/videoseries?list=PLSEuiTyopfUFJ11qJ1v3HXafhV6AYFtMd",
+      "https://www.youtube.com/embed/PkkH1onwgAE?si=GsodOZmEC8qOjyUz",
     playlistUrl:
-      "https://youtube.com/playlist?list=PLSEuiTyopfUFJ11qJ1v3HXafhV6AYFtMd&si=wM_l-U6XNYh3uLW_"
+      "https://youtube.com/playlist?list=PLSEuiTyopfUF3Yz4EtnpfoI9yPNVSJPxR&si=ShfJ0dQirS8rDhsI"
   }
 ];
 
