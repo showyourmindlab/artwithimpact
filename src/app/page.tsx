@@ -47,7 +47,7 @@ const programs = [
     image: "/images/class.png",
     description:
       "예술, 기술, 사회 혁신을 주제로 정규수업을 운영합니다. 2026-1 'Art, Technology, and Social Impact' 수업은 카카오임팩트 재단과 공동 운영됩니다.",
-    link: "https://bottlenose-confidence-9c1.notion.site/26-1-Art-Technology-and-Social-Impact-2fdba058f8ce8091b352f3b9b20bb550"
+    link: "https://sogangimpact2026.vercel.app/"
   },
   {
     title: "예술 창업",
@@ -61,27 +61,29 @@ const impacts = [
   {
     year: "2026",
     items: [
-      "체혐형 전시 '공론지', ISEA(International Symposium on Electronic Art)에 선정"
+      "체혐형 전시 '공론지', ISEA(International Symposium on Electronic Art)에 선정",
+      "카카오임팩트 테크포임팩트 수업 공동 운영, Art, Technology, and Social Impact"
     ]
   },
   {
     year: "2025",
     items: [
       "단편영상 '리와인드' 서강청년영화제 상영작 선정",
-      "체험형 전시 '고쳐쓰기' 대구희움일본군위안부 역사관 전시 및 ISEA 2026 발표",
+      "체험형 전시 '고쳐쓰기' 대구희움일본군위안부 역사관 전시",
       "체험형 전시 '기록도록' 서강대학교 이주연 갤러리 전시",
       "예술창업팀 UDN과 INKUDA, 2025 아트코리아랩 대학예술창업 피칭어워즈에서 최종 우수팀으로 선정"
     ]
   },
   {
     year: "2024",
-    items: ["미국 UCLA 등 4개 대학과 함께 위안부 문제 인문예술 프로젝트 국제공동발표회 개최"]
+    items: ["미국 UCLA 등 4개 대학과 함께 위안부 문제 인문예술 프로젝트 국제공동발표회 개최",
+           "크리에이티브 프로젝트 3개팀(오윈, 러닝걸스, 도토리), Art & Technology Conference 에서 전시"]
   },
   {
     year: "2023",
     items: [
-      "UDN팀 다큐멘터리 '소망빛(Wishful Light)' LA Women in Film Festival 공식 선정",
-      "가상 AI 캐릭터 디토 프로젝트 ISEA 2025 발표",
+      "UDN팀 다큐멘터리 '소망빛(Wishful Light)' 미국 LA Women in Film Festival 공식 선정",
+      "가상 AI 캐릭터 디토 프로젝트 ISEA(International Symposium on Electronic Art) 2025 발표",
       "수신양호팀 팀장, MIT Media Lab 소셜 임팩트 분야 대학원 진학",
       "걷는사이 팀, 2023 아트코리아랩 대학예술창업 최우수상 선정"
     ]
