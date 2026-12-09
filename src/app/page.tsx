@@ -61,7 +61,7 @@ const impacts = [
   {
     year: "2026",
     items: [
-      "체혐형 전시 '공론지', ISEA(International Symposium on Electronic Art)에 선정",
+      "체혐형 전시 '공론지', ISEA(International Symposium on Electronic Art) 2026 Dubai 에서 발표",
       "카카오임팩트 테크포임팩트 수업 공동 운영, Art, Technology, and Social Impact"
     ]
   },
