@@ -113,8 +113,8 @@ const heroEtcImages = [
 /** PRD Section 5 — Project Video Archive */
 const videoPlaylists = [
   {
-    title: "크리에이티브 프로젝트",
-    subtitle: "Creative Projects",
+    title: "CARE 프로그램",
+    subtitle: "미국 NGO 단체 CARE 와 함께하는 여성인권 인식 제고 위한 창작 지원 프로그램",
     embedSrc:
       "https://www.youtube.com/embed/videoseries?list=PLSEuiTyopfUF_niq75QQf-WH5cGAGEiCi",
     playlistUrl:
@@ -122,11 +122,19 @@ const videoPlaylists = [
   },
   {
     title: "예술창업",
-    subtitle: "Art × Tech Start-up",
+    subtitle: "아트코리아랩과 함께하는 예술창업 교육 및 지원 프로그램",
     embedSrc:
       "https://www.youtube.com/embed/PkkH1onwgAE?si=GsodOZmEC8qOjyUz",
     playlistUrl:
       "https://youtube.com/playlist?list=PLSEuiTyopfUF3Yz4EtnpfoI9yPNVSJPxR&si=ShfJ0dQirS8rDhsI"
+  },
+  {
+    title: "ART, TECH & SOCIAL IMPACT",
+    subtitle: "Kakao Impact 재단과 함께하는 학석사 정규 수업",
+    embedSrc:
+      "https://www.youtube.com/embed/videoseries?list=PLfHy3lk64xcw",
+    playlistUrl:
+      "https://www.youtube.com/playlist?list=PLfHy3lk64xcw"
   }
 ];
 
