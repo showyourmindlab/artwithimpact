@@ -362,7 +362,7 @@ export default function Home() {
                   <p>{program.description}</p>
                   {program.link && (
                     <Link href={program.link} target="_blank" rel="noreferrer">
-                      수업 안내 보기
+                      2026-1 수업 사이트 가기
                     </Link>
                   )}
                 </motion.article>
