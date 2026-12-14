@@ -562,7 +562,7 @@ a {
   }
 
   .sponsor-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .archive-playlists {
@@ -602,10 +602,4 @@ a {
 .lang-toggle button.is-active {
   background: var(--brand);
   color: #fff;
-}
-
-/* Keep partner logos inside their cells when the 4-column grid is narrow */
-.sponsor-item img {
-  max-width: 100%;
-  height: auto;
 }

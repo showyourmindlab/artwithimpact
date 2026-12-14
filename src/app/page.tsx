@@ -21,8 +21,8 @@ const ui = {
   viewPrograms: { ko: "프로그램 보기", en: "View Programs" },
   videoArchive: { ko: "영상 아카이브", en: "Video Archive" },
   about: {
-    ko: "Art With Impact 프로그램은 예술과 기술을 통한 사회적 변화(Social Impact)를 만들어내는 다양한 창의적 시도를 지원하기 위해 서강대학교 ART & TECHNOLOGY 학과에서 2022년에 시작되었습니다. 우리는 인권, 사회적 불평등, 지속 가능한 환경, 청년 세대의 행복, 사회적 양극화, 그리고 AI로 인한 변화 등 우리 사회가 직면한 여러 문제들에 주목합니다. 2023년부터 미국 NGO 단체인 CARE의 기금을 기반으로 전시 여성 인권 문제를 다루는 크리에이터를 지원하며, 예술경영지원센터 아트코리아랩의 예술창업프로그램을 운영하였고, 2026년부터는 Kakao Impact 재단과 함께 테크포임팩트 수업을 공동 진행합니다. 2027년부터는 Dalio Philanthropies의 OceanX 프로그램과 함께 해양 환경을 주제로 한 크리에이티브 프로젝트를 공동 지원합니다.",
-    en: "Art With Impact was launched in 2022 in the Department of Art & Technology at Sogang University to support creative endeavors that drive social impact through art and technology. We focus on the challenges our society faces, including human rights, social inequality, environmental sustainability, the well-being of young people, social polarization, and the changes brought by AI. Since 2023, we have supported creators addressing women's human rights in wartime with funding from CARE, a U.S. NGO, and have run the arts startup program of Arts Korea Lab at the Korea Arts Management Service. From 2026, we co-teach a Tech for Impact course with the Kakao Impact Foundation. Starting in 2027, we will also partner with OceanX, an initiative of Dalio Philanthropies, to support creative projects on the ocean environment."
+    ko: "Art With Impact 프로그램은 예술과 기술을 통한 사회적 변화(Social Impact)를 만들어내는 다양한 창의적 시도를 지원하기 위해 서강대학교 ART & TECHNOLOGY 학과에서 2022년에 시작되었습니다. 우리는 인권, 사회적 불평등, 지속 가능한 환경, 청년 세대의 행복, 사회적 양극화, 그리고 AI로 인한 변화 등 우리 사회가 직면한 여러 문제들에 주목합니다. 2023년부터 미국 NGO 단체인 CARE의 기금을 기반으로 전시 여성 인권 문제를 다루는 크리에이터를 지원하며, 예술경영지원센터 아트코리아랩의 예술창업프로그램을 운영하였고, 2026년부터는 Kakao Impact 재단과 함께 테크포임팩트 수업을 공동 진행합니다.",
+    en: "Art With Impact was launched in 2022 in the Department of Art & Technology at Sogang University to support creative endeavors that drive social impact through art and technology. We focus on the challenges our society faces, including human rights, social inequality, environmental sustainability, the well-being of young people, social polarization, and the changes brought by AI. Since 2023, we have supported creators addressing women's human rights in wartime with funding from CARE, a U.S. NGO, and have run the arts startup program of Arts Korea Lab at the Korea Arts Management Service. From 2026, we co-teach a Tech for Impact course with the Kakao Impact Foundation."
   },
   committeeSubtitle: {
     ko: "Art With Impact를 운영하는 교수진을 소개합니다.",
@@ -66,8 +66,8 @@ const committee: { name: L; role: L; image: string }[] = [
   {
     name: { ko: "최용순", en: "Yongsoon Choi" },
     role: {
-      ko: "서강대 ART & TECHNOLOGY 학과 교수, Sogang-OceanX Program 책임자",
-      en: "Professor, Dept. of Art & Technology, Sogang University; Director, Sogang-OceanX Program"
+      ko: "서강대 ART & TECHNOLOGY 학과 교수",
+      en: "Professor, Dept. of Art & Technology, Sogang University"
     },
     image: "/images/yongsoon.jpg"
   }
@@ -175,8 +175,7 @@ const impacts: { year: string; items: L[] }[] = [
 const sponsors = [
   { name: "CARE", image: "/images/care-logo.png" },
   { name: "KakaoImpact", image: "/images/kakaoimpact-logo.jpg" },
-  { name: "ARTS KOREA LAB", image: "/images/artskorea-logo.jpg" },
-  { name: "OceanX", image: "/images/oceanx-logo.jpg" }
+  { name: "ARTS KOREA LAB", image: "/images/artskorea-logo.jpg" }
 ];
 
 const footerLogos = ["/images/sogang-logo.png", "/images/at-logo.png"];
